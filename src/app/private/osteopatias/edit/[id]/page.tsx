@@ -171,64 +171,38 @@ const formSchema = z.object({
     testeInibicaoPodal: z.boolean().default(false),
     txtTesteInibicaoPodal: z.string().max(50, "O campo deve ter no máximo 50 caracteres").optional(),
 
-    // classe1: z
-    //     boolean().default(false),
-    // classe2: z
-    //     boolean().default(false),
-    // aberta: z
-    //     boolean().default(false),
-    // profunda: z
-    //     boolean().default(false),
-    // classe3: z
-    //     boolean().default(false),
-    // mordidaCruzadaD: z
-    //     boolean().default(false),
-    // mordidaCruzadaE: z
-    //     boolean().default(false),
-    // mordidaCruzadaB: z
-    //     boolean().default(false),
-    // ausenciaDeDentes: z
-    //     .string().max(50, "O campo deve ter no máximo 50 caracteres").optional(),
-    // testeInibicaoATM: z
-    //     boolean().default(false),
-    // txtTesteInibicaoATM: z
-    //     .string().max(50, "O campo deve ter no máximo 50 caracteres").optional(),
-    // estrabismoConvergenteD: z
-    //     boolean().default(false),
-    // estrabismoConvergenteE: z
-    //     boolean().default(false),
-    // estrabismoDivergenteD: z
-    //     boolean().default(false),
-    // estrabismoDivergenteE: z
-    //     boolean().default(false),
-    // hipoconvergenciaD: z
-    //     boolean().default(false),
-    // hipoconvergenciaE: z
-    //     boolean().default(false),
-    // hipoconvergenciaBilateral: z
-    //     boolean().default(false),
-    // testeInibicaoOlhos: z
-    //     boolean().default(false),
-    // txtTesteInibicaoOlhos: z
-    //     .string().max(50, "O campo deve ter no máximo 50 caracteres").optional(),
-    // cicatriz: z
-    //     boolean().default(false),
-    // localCicatriz: z
-    //     .string().max(500, "O campo deve ter no máximo 500 caracteres").optional(),
-    // testeInibicaoCicatriz: z
-    //     boolean().default(false),
-    // txtTesteInibicaoCicatriz: z
-    //     .string().max(50, "O campo deve ter no máximo 50 caracteres").optional(),
-    // lift: z
-    //     boolean().default(false),
-    // txtLift: z
-    //     .string().max(50, "O campo deve ter no máximo 50 caracteres").optional(),
-    // localViscera: z
-    //     .string().max(500, "O campo deve ter no máximo 500 caracteres").optional(),
-    // testeInibicaoLift: z
-    //     boolean().default(false),
-    // txtTesteInibicaoLift: z
-    //     .string().max(50, "O campo deve ter no máximo 50 caracteres").optional(),
+    classe1: z.boolean().default(false),
+    classe2: z.boolean().default(false),
+    aberta: z.boolean().default(false),
+    profunda: z.boolean().default(false),
+    classe3: z.boolean().default(false),
+    mordidaCruzadaD: z.boolean().default(false),
+    mordidaCruzadaE: z.boolean().default(false),
+    mordidaCruzadaB: z.boolean().default(false),
+    ausenciaDeDentes: z.string().max(50, "O campo deve ter no máximo 50 caracteres").optional(),
+    testeInibicaoATM: z.boolean().default(false),
+    txtTesteInibicaoATM: z.string().max(50, "O campo deve ter no máximo 50 caracteres").optional(),
+
+    estrabismoConvergenteD: z.boolean().default(false),
+    estrabismoConvergenteE: z.boolean().default(false),
+    estrabismoDivergenteD: z.boolean().default(false),
+    estrabismoDivergenteE: z.boolean().default(false),
+    hipoconvergenciaD: z.boolean().default(false),
+    hipoconvergenciaE: z.boolean().default(false),
+    hipoconvergenciaBilateral: z.boolean().default(false),
+    testeInibicaoOlhos: z.boolean().default(false),
+    txtTesteInibicaoOlhos: z.string().max(50, "O campo deve ter no máximo 50 caracteres").optional(),
+
+    cicatriz: z.boolean().default(false),
+    localCicatriz: z.string().max(500, "O campo deve ter no máximo 500 caracteres").optional(),
+    testeInibicaoCicatriz: z.boolean().default(false),
+    txtTesteInibicaoCicatriz: z.string().max(50, "O campo deve ter no máximo 50 caracteres").optional(),
+
+    lift: z.boolean().default(false),
+    txtLift: z.string().max(50, "O campo deve ter no máximo 50 caracteres").optional(),
+    localViscera: z.string().max(500, "O campo deve ter no máximo 500 caracteres").optional(),
+    testeInibicaoLift: z.boolean().default(false),
+    txtTesteInibicaoLift: z.string().max(50, "O campo deve ter no máximo 50 caracteres").optional(),
 })
 
 type Osteopatia = {
@@ -515,35 +489,38 @@ export default function EditOsteopatiaPage() {
             testeInibicaoPodal: false,
             txtTesteInibicaoPodal: "",
 
-            // classe1: false,
-            // classe2: false,
-            // aberta: false,
-            // profunda: false,
-            // classe3: false,
-            // mordidaCruzadaD: false,
-            // mordidaCruzadaE: false,
-            // mordidaCruzadaB: false,
-            // ausenciaDeDentes: "",
-            // testeInibicaoATM: false,
-            // txtTesteInibicaoATM: "",
-            // estrabismoConvergenteD: false,
-            // estrabismoConvergenteE: false,
-            // estrabismoDivergenteD: false,
-            // estrabismoDivergenteE: false,
-            // hipoconvergenciaD: false,
-            // hipoconvergenciaE: false,
-            // hipoconvergenciaBilateral: false,
-            // testeInibicaoOlhos: false,
-            // txtTesteInibicaoOlhos: "",
-            // cicatriz: false,
-            // localCicatriz: "",
-            // testeInibicaoCicatriz: false,
-            // txtTesteInibicaoCicatriz: "",
-            // lift: false,
-            // txtLift: "",
-            // localViscera: "",
-            // testeInibicaoLift: false,
-            // txtTesteInibicaoLift: "",
+            classe1: false,
+            classe2: false,
+            aberta: false,
+            profunda: false,
+            classe3: false,
+            mordidaCruzadaD: false,
+            mordidaCruzadaE: false,
+            mordidaCruzadaB: false,
+            ausenciaDeDentes: "",
+            testeInibicaoATM: false,
+            txtTesteInibicaoATM: "",
+
+            estrabismoConvergenteD: false,
+            estrabismoConvergenteE: false,
+            estrabismoDivergenteD: false,
+            estrabismoDivergenteE: false,
+            hipoconvergenciaD: false,
+            hipoconvergenciaE: false,
+            hipoconvergenciaBilateral: false,
+            testeInibicaoOlhos: false,
+            txtTesteInibicaoOlhos: "",
+
+            cicatriz: false,
+            localCicatriz: "",
+            testeInibicaoCicatriz: false,
+            txtTesteInibicaoCicatriz: "",
+
+            lift: false,
+            txtLift: "",
+            localViscera: "",
+            testeInibicaoLift: false,
+            txtTesteInibicaoLift: "",
 
         }
     })
@@ -703,6 +680,39 @@ export default function EditOsteopatiaPage() {
                         peEsquerdoCavo: dadosFormatados.peEsquerdoCavo || false,
                         testeInibicaoPodal: dadosFormatados.testeInibicaoPodal || false,
                         txtTesteInibicaoPodal: dadosFormatados.txtTesteInibicaoPodal || "",
+
+                        classe1: dadosFormatados.classe1 || false,
+                        classe2: dadosFormatados.classe2 || false,
+                        aberta: dadosFormatados.aberta || false,
+                        profunda: dadosFormatados.profunda || false,
+                        classe3: dadosFormatados.classe3 || false,
+                        mordidaCruzadaD: dadosFormatados.mordidaCruzadaD || false,
+                        mordidaCruzadaE: dadosFormatados.mordidaCruzadaE || false,
+                        mordidaCruzadaB: dadosFormatados.mordidaCruzadaB || false,
+                        ausenciaDeDentes: dadosFormatados.ausenciaDeDentes || "",
+                        testeInibicaoATM: dadosFormatados.testeInibicaoATM || false,
+                        txtTesteInibicaoATM: dadosFormatados.txtTesteInibicaoATM || "",
+
+                        estrabismoConvergenteD: dadosFormatados.estrabismoConvergenteD || false,
+                        estrabismoConvergenteE: dadosFormatados.estrabismoConvergenteE || false,
+                        estrabismoDivergenteD: dadosFormatados.estrabismoDivergenteD || false,
+                        estrabismoDivergenteE: dadosFormatados.estrabismoDivergenteE || false,
+                        hipoconvergenciaD: dadosFormatados.hipoconvergenciaD || false,
+                        hipoconvergenciaE: dadosFormatados.hipoconvergenciaE || false,
+                        hipoconvergenciaBilateral: dadosFormatados.hipoconvergenciaBilateral || false,
+                        testeInibicaoOlhos: dadosFormatados.testeInibicaoOlhos || false,
+                        txtTesteInibicaoOlhos: dadosFormatados.txtTesteInibicaoOlhos || "",
+
+                        cicatriz: dadosFormatados.cicatriz || false,
+                        localCicatriz: dadosFormatados.localCicatriz || "",
+                        testeInibicaoCicatriz: dadosFormatados.testeInibicaoCicatriz || false,
+                        txtTesteInibicaoCicatriz: dadosFormatados.txtTesteInibicaoCicatriz || "",
+
+                        lift: dadosFormatados.lift || false,
+                        txtLift: dadosFormatados.txtLift || "",
+                        localViscera: dadosFormatados.localViscera || "",
+                        testeInibicaoLift: dadosFormatados.testeInibicaoLift || false,
+                        txtTesteInibicaoLift: dadosFormatados.txtTesteInibicaoLift || "",
                     })
                 }
             } catch (error) {
@@ -1549,7 +1559,7 @@ export default function EditOsteopatiaPage() {
                             </TabsContent>
 
                             <TabsContent value="captores">
-                                <div className="flex flex-col  bg-blue-400 w-1/2">
+                                <div className="flex flex-col w-1/2">
                                     <Card className="relative border-black mt-4 bg-nubank ">
 
                                         <div className="absolute -top-3 px-2 text-sm font-bold text-black bg-nubank ml-4 ">
@@ -1615,7 +1625,7 @@ export default function EditOsteopatiaPage() {
                                             </div>
 
                                             <div className="flex flex-wrap gap-2 mt-4">
-                                                <CheckboxPadrao name="testeInibicaoPodal" label="Teste de Inibição (Se positivo, quais segmentos)" />
+                                                <CheckboxPadrao name="testeInibicaoPodal" label="Teste de inibição (Se positivo, quais segmentos)" />
                                             </div>
 
                                             <div>
@@ -1638,7 +1648,245 @@ export default function EditOsteopatiaPage() {
                                             </div>
 
                                         </CardContent>
+
                                     </Card>
+
+                                    <Card className="relative border-black mt-4 bg-nubank ">
+
+                                        <div className="absolute -top-3 px-2 text-sm font-bold text-black bg-nubank ml-4 ">
+                                            ATM
+                                        </div>
+
+                                        <CardContent className="space-y-3 mt-2 pb-2">
+                                            <div className="flex flex-wrap gap-2">
+                                                <CheckboxPadrao name="classe1" label="Classe 1" />
+                                                <CheckboxPadrao name="classe2" label="Classe 2" />
+                                                <CheckboxPadrao name="aberta" label="Aberta" />
+                                                <CheckboxPadrao name="profunda" label="Profunda" />
+                                                <CheckboxPadrao name="classe3" label="Classe 3" />
+                                                <CheckboxPadrao name="mordidaCruzadaD" label="Mordida cruzada D" />
+                                                <CheckboxPadrao name="mordidaCruzadaE" label="Mordida cruzada E" />
+                                                <CheckboxPadrao name="mordidaCruzadaB" label="Mordida cruzada Bilateral" />
+                                            </div>
+
+                                            <div className="flex flex-wrap gap-2 mt-4">
+                                                <CheckboxPadrao name="testeInibicaoATM" label="Teste de inibição (Se positivo, quais segmentos)" />
+                                            </div>
+
+                                            <div>
+                                                <FormField
+                                                    control={form.control}
+                                                    name="txtTesteInibicaoATM"
+                                                    render={({ field }) => (
+                                                        <FormItem className="w-full md:w-auto">
+                                                            <FormControl>
+                                                                <Input
+                                                                    {...field}
+                                                                    className="w-full border p-2 bg-white text-black"
+                                                                />
+                                                            </FormControl>
+                                                            <FormMessage />
+                                                        </FormItem>
+                                                    )}
+                                                />
+                                            </div>
+
+                                            <div>
+                                                <FormLabel className="font-semibold">Ausência de dentes</FormLabel>
+                                                <FormField
+                                                    control={form.control}
+                                                    name="ausenciaDeDentes"
+                                                    render={({ field }) => (
+                                                        <FormItem className="w-full md:w-auto">
+                                                            <FormControl>
+                                                                <Input
+                                                                    {...field}
+                                                                    className="w-full border p-2 bg-white text-black"
+                                                                />
+                                                            </FormControl>
+                                                            <FormMessage />
+                                                        </FormItem>
+                                                    )}
+                                                />
+                                            </div>
+
+                                        </CardContent>
+                                    </Card>
+
+                                    <Card className="relative border-black mt-4 bg-nubank ">
+
+                                        <div className="absolute -top-3 px-2 text-sm font-bold text-black bg-nubank ml-4 ">
+                                            Olhos
+                                        </div>
+
+                                        <CardContent className="space-y-3 mt-2 pb-2">
+                                            <div className="flex flex-wrap gap-2">
+                                                <CheckboxPadrao name="estrabismoConvergenteD" label="Estrabismo convergente D" />
+                                                <CheckboxPadrao name="estrabismoConvergenteE" label="Estrabismo convergente E" />
+                                                <CheckboxPadrao name="estrabismoDivergenteD" label="Estrabismo divergente D" />
+                                                <CheckboxPadrao name="estrabismoDivergenteE" label="Estrabismo divergente E" />
+                                                <CheckboxPadrao name="hipoconvergenciaD" label="Hipoconvergência D" />
+                                                <CheckboxPadrao name="hipoconvergenciaE" label="hipoconvergência E" />
+                                                <CheckboxPadrao name="hipoconvergenciaBilateral" label="Hipoconvergencia Bilateral" />
+                                            </div>
+
+                                            <div className="flex flex-wrap gap-2 mt-4">
+                                                <CheckboxPadrao name="testeInibicaoOlhos" label="Teste de inibição (Se positivo, quais segmentos)" />
+                                            </div>
+
+                                            <div>
+                                                <FormField
+                                                    control={form.control}
+                                                    name="txtTesteInibicaoOlhos"
+                                                    render={({ field }) => (
+                                                        <FormItem className="w-full md:w-auto">
+                                                            <FormControl>
+                                                                <Input
+                                                                    {...field}
+                                                                    className="w-full border p-2 bg-white text-black"
+                                                                />
+                                                            </FormControl>
+                                                            <FormMessage />
+                                                        </FormItem>
+                                                    )}
+                                                />
+                                            </div>
+
+                                        </CardContent>
+                                    </Card>
+
+                                    <Card className="relative border-black mt-4 bg-nubank ">
+
+                                        <div className="absolute -top-3 px-2 text-sm font-bold text-black bg-nubank ml-4 ">
+                                            Cicatrizes
+                                        </div>
+
+                                        <CardContent className="space-y-3 mt-2 pb-2">
+
+                                            <div className="flex flex-wrap gap-2 mt-4">
+                                                <CheckboxPadrao name="cicatriz" label="Cicatrizes" />
+                                            </div>
+
+                                            <div>
+                                                <FormField
+                                                    control={form.control}
+                                                    name="localCicatriz"
+                                                    render={({ field }) => (
+                                                        <FormItem>
+                                                            <FormLabel className="font-semibold">Local</FormLabel>
+                                                            <FormControl>
+                                                                <Textarea
+                                                                    {...field}
+                                                                    className="w-full border p-2 bg-white text-black resize-none"
+                                                                    rows={3}
+                                                                />
+                                                            </FormControl>
+                                                            <FormMessage />
+                                                        </FormItem>
+                                                    )}
+                                                />
+                                            </div>
+
+                                            <div className="flex flex-wrap gap-2 mt-4">
+                                                <CheckboxPadrao name="testeInibicaoCicatriz" label="Teste de inibição (Se positivo, quais segmentos)" />
+                                            </div>
+
+                                            <div>
+                                                <FormField
+                                                    control={form.control}
+                                                    name="txtTesteInibicaoCicatriz"
+                                                    render={({ field }) => (
+                                                        <FormItem className="w-full md:w-auto">
+                                                            <FormControl>
+                                                                <Input
+                                                                    {...field}
+                                                                    className="w-full border p-2 bg-white text-black"
+                                                                />
+                                                            </FormControl>
+                                                            <FormMessage />
+                                                        </FormItem>
+                                                    )}
+                                                />
+                                            </div>
+
+                                        </CardContent>
+                                    </Card>
+
+                                    <Card className="relative border-black mt-4 bg-nubank ">
+
+                                        <div className="absolute -top-3 px-2 text-sm font-bold text-black bg-nubank ml-4 ">
+                                            Vísceras
+                                        </div>
+
+                                        <CardContent className="space-y-3 mt-2 pb-2">
+
+                                            <div className="flex flex-wrap gap-2 mt-4">
+                                                <CheckboxPadrao name="lift" label="Lift positivo? (Se sim, qual víscera)" />
+                                            </div>
+
+                                            <div>
+                                                <FormField
+                                                    control={form.control}
+                                                    name="txtLift"
+                                                    render={({ field }) => (
+                                                        <FormItem className="w-full md:w-auto">
+                                                            <FormControl>
+                                                                <Input
+                                                                    {...field}
+                                                                    className="w-full border p-2 bg-white text-black"
+                                                                />
+                                                            </FormControl>
+                                                            <FormMessage />
+                                                        </FormItem>
+                                                    )}
+                                                />
+                                            </div>
+
+                                            <div>
+                                                <FormField
+                                                    control={form.control}
+                                                    name="localViscera"
+                                                    render={({ field }) => (
+                                                        <FormItem>
+                                                            <FormLabel className="font-semibold">Local</FormLabel>
+                                                            <FormControl>
+                                                                <Textarea
+                                                                    {...field}
+                                                                    className="w-full border p-2 bg-white text-black resize-none"
+                                                                    rows={3}
+                                                                />
+                                                            </FormControl>
+                                                            <FormMessage />
+                                                        </FormItem>
+                                                    )}
+                                                />
+                                            </div>
+
+                                            <div className="flex flex-wrap gap-2 mt-4">
+                                                <CheckboxPadrao name="testeInibicaoLift" label="Teste de inibição (Se positivo, quais segmentos)" />
+                                            </div>
+
+                                            <div>
+                                                <FormField
+                                                    control={form.control}
+                                                    name="txtTesteInibicaoLift"
+                                                    render={({ field }) => (
+                                                        <FormItem className="w-full md:w-auto">
+                                                            <FormControl>
+                                                                <Input
+                                                                    {...field}
+                                                                    className="w-full border p-2 bg-white text-black"
+                                                                />
+                                                            </FormControl>
+                                                            <FormMessage />
+                                                        </FormItem>
+                                                    )}
+                                                />
+                                            </div>
+
+                                        </CardContent>
+                                    </Card>
+
                                 </div>
                             </TabsContent>
 
